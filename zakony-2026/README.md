@@ -1,6 +1,6 @@
 # Republic of Ingushetia: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 14 versions, from 2026-02-20 (latest in force: 2026-10-05) · <http://publication.pravo.gov.ru/documents/block/region06>
+Законы 2026 · 15 versions, from 2026-02-20 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region06>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -46,6 +46,7 @@
 | Закон № 45-РЗ | [45-rz.md](45-rz.md) | 1 | 2026-10-05 |
 | Закон № 46-РЗ | [46-rz.md](46-rz.md) | 1 | 2026-10-05 |
 | Закон № 47-РЗ | [47-rz.md](47-rz.md) | 1 | 2026-10-05 |
+| Закон № 48-РЗ | [48-rz.md](48-rz.md) | 1 | 2026-12-01 |
 | Закон № 5-РЗ | [5-rz.md](5-rz.md) | 0 |  |
 | Закон № 6-РЗ | [6-rz.md](6-rz.md) | 0 |  |
 | Закон № 7-РЗ | [7-rz.md](7-rz.md) | 0 |  |

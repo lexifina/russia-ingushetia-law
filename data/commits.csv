@@ -1,5 +1,5 @@
 day,kind,law,acts,files,branch
-2015-06-01,start,,zakony-2015,8,main
+2015-06-01,baseline,,zakony-2015,8,main
 2015-06-04,law,portal-2015-06-04,zakony-2015,2,main
 2015-06-05,law,portal-2015-06-05,zakony-2015,2,main
 2015-07-01,law,portal-2015-07-01,zakony-2015,2,main
@@ -13,7 +13,7 @@ day,kind,law,acts,files,branch
 2015-12-09,law,portal-2015-12-09,zakony-2015,1,main
 2015-12-14,law,portal-2015-12-14,zakony-2015,2,main
 2015-12-29,law,portal-2015-12-29,zakony-2015,8,main
-2016-01-04,start,,zakony-2016,3,main
+2016-01-04,baseline,,zakony-2016,3,main
 2016-02-08,law,portal-2016-02-08,zakony-2016,4,main
 2016-03-02,law,portal-2016-03-02,zakony-2016,1,main
 2016-03-30,law,portal-2016-03-30,zakony-2016,6,main
@@ -33,7 +33,7 @@ day,kind,law,acts,files,branch
 2016-12-28,law,portal-2016-12-28,zakony-2016,1,main
 2016-12-29,law,portal-2016-12-29,zakony-2016,9,main
 2016-12-30,law,portal-2016-12-30,zakony-2016,2,main
-2017-02-01,start,,zakony-2017,3,main
+2017-02-01,baseline,,zakony-2017,3,main
 2017-02-27,law,portal-2017-02-27,zakony-2017,1,main
 2017-03-07,law,portal-2017-03-07,zakony-2017,4,main
 2017-03-14,law,portal-2017-03-14,zakony-2017,1,main
@@ -53,7 +53,7 @@ day,kind,law,acts,files,branch
 2017-12-20,law,portal-2017-12-20,zakony-2017,10,main
 2017-12-28,law,portal-2017-12-28,zakony-2017,1,main
 2017-12-29,law,portal-2017-12-29,zakony-2017,7,main
-2018-01-26,start,,zakony-2018,1,main
+2018-01-26,baseline,,zakony-2018,1,main
 2018-02-27,law,portal-2018-02-27,zakony-2018,7,main
 2018-03-26,law,portal-2018-03-26,zakony-2018,4,main
 2018-04-09,law,portal-2018-04-09,zakony-2018,3,main
@@ -67,7 +67,7 @@ day,kind,law,acts,files,branch
 2018-10-30,law,portal-2018-10-30,zakony-2018,1,main
 2018-12-04,law,portal-2018-12-04,zakony-2018,3,main
 2018-12-25,law,portal-2018-12-25,zakony-2018,1,main
-2019-01-04,start,,zakony-2019,11,main
+2019-01-04,baseline,,zakony-2019,11,main
 2019-03-06,law,portal-2019-03-06,zakony-2019,6,main
 2019-03-13,law,portal-2019-03-13,zakony-2019,2,main
 2019-04-29,law,portal-2019-04-29,zakony-2019,3,main
@@ -85,7 +85,7 @@ day,kind,law,acts,files,branch
 2019-12-16,law,portal-2019-12-16,zakony-2019,2,main
 2019-12-20,law,portal-2019-12-20,zakony-2019,1,main
 2019-12-31,law,portal-2019-12-31,zakony-2019,6,main
-2020-02-03,start,,zakony-2020,1,main
+2020-02-03,baseline,,zakony-2020,1,main
 2020-02-06,law,portal-2020-02-06,zakony-2020,1,main
 2020-03-02,law,portal-2020-03-02,zakony-2020,1,main
 2020-03-03,law,portal-2020-03-03,zakony-2020,3,main
@@ -104,7 +104,7 @@ day,kind,law,acts,files,branch
 2020-12-09,law,portal-2020-12-09,zakony-2020,1,main
 2020-12-21,law,portal-2020-12-21,zakony-2020,5,main
 2020-12-30,law,portal-2020-12-30,zakony-2020,12,main
-2021-02-10,start,,zakony-2021,1,main
+2021-02-10,baseline,,zakony-2021,1,main
 2021-03-10,law,portal-2021-03-10,zakony-2021,6,main
 2021-03-29,law,portal-2021-03-29,zakony-2021,1,main
 2021-04-01,law,portal-2021-04-01,zakony-2021,3,main
@@ -123,7 +123,7 @@ day,kind,law,acts,files,branch
 2021-12-23,law,portal-2021-12-23,zakony-2021,1,main
 2021-12-27,law,portal-2021-12-27,zakony-2021,1,main
 2021-12-29,law,portal-2021-12-29,zakony-2021,1,main
-2022-02-01,start,,zakony-2022,1,main
+2022-02-01,baseline,,zakony-2022,1,main
 2022-03-04,law,portal-2022-03-04,zakony-2022,2,main
 2022-04-04,law,portal-2022-04-04,zakony-2022,2,main
 2022-04-26,law,portal-2022-04-26,zakony-2022,3,main
@@ -138,7 +138,7 @@ day,kind,law,acts,files,branch
 2022-12-07,law,portal-2022-12-07,zakony-2022,8,main
 2022-12-28,law,portal-2022-12-28,zakony-2022,2,main
 2022-12-29,law,portal-2022-12-29,zakony-2022,3,main
-2023-01-03,start,,zakony-2023,1,main
+2023-01-03,baseline,,zakony-2023,1,main
 2023-01-12,law,portal-2023-01-12,zakony-2023,12,main
 2023-01-13,law,portal-2023-01-13,zakony-2023,2,main
 2023-02-02,law,portal-2023-02-02,zakony-2023,3,main
@@ -157,7 +157,7 @@ day,kind,law,acts,files,branch
 2023-11-30,law,portal-2023-11-30,zakony-2023,1,main
 2023-12-08,law,portal-2023-12-08,zakony-2023,1,main
 2023-12-31,law,portal-2023-12-31,zakony-2023,16,main
-2024-01-31,start,,zakony-2024,2,main
+2024-01-31,baseline,,zakony-2024,2,main
 2024-02-08,law,portal-2024-02-08,zakony-2024,1,main
 2024-02-09,law,portal-2024-02-09,zakony-2024,1,main
 2024-03-21,law,portal-2024-03-21,zakony-2024,10,main
@@ -167,7 +167,7 @@ day,kind,law,acts,files,branch
 2024-07-17,law,portal-2024-07-17,zakony-2024,3,main
 2024-07-23,law,portal-2024-07-23,zakony-2024,1,main
 2024-12-27,law,portal-2024-12-27,zakony-2024,4,main
-2025-02-13,start,,zakony-2025,5,main
+2025-02-13,baseline,,zakony-2025,5,main
 2025-03-19,law,portal-2025-03-19,zakony-2025,1,main
 2025-04-15,law,portal-2025-04-15,zakony-2025,6,main
 2025-07-14,law,portal-2025-07-14,zakony-2025,8,main
@@ -178,7 +178,7 @@ day,kind,law,acts,files,branch
 2025-12-12,law,portal-2025-12-12,zakony-2025,8,main
 2025-12-29,law,portal-2025-12-29,zakony-2025,1,main
 2025-12-30,law,portal-2025-12-30,zakony-2025,16,main
-2026-02-20,start,,zakony-2026,9,main
+2026-02-20,baseline,,zakony-2026,9,main
 2026-03-18,law,portal-2026-03-18,zakony-2026,3,main
 2026-04-10,law,portal-2026-04-10,zakony-2026,3,main
 2026-04-16,law,portal-2026-04-16,zakony-2026,3,main
@@ -192,3 +192,4 @@ day,kind,law,acts,files,branch
 2026-07-11,law,portal-2026-07-11,zakony-2026,1,main
 2026-09-09,law,portal-2026-09-09,zakony-2026,1,main
 2026-10-05,law,portal-2026-10-05,zakony-2026,4,main
+2026-12-01,law,portal-2026-12-01,zakony-2026,1,main
