@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:13:53Z",
+ "generated": "2026-12-05T06:32:14Z",
  "latest": {
   "pravo-ingushetia|russia/ingushetia/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 717,
     "source_in_scope": 717
    },
-   "check_id": "ru-pravo-ingushetia-20261204T052200Z",
+   "check_id": "ru-pravo-ingushetia-20261205T053331Z",
    "commits": null,
    "corpus": "russia/ingushetia/acts",
    "error": null,
-   "finished": "2026-12-04T05:22:30Z",
+   "finished": "2026-12-05T05:34:00Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region06: 717 law-type documents listed (every page read); 717 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "717 law-type documents in block region06; newest published 2026-12-01",
    "source": "pravo-ingushetia",
-   "started": "2026-12-04T05:22:00Z",
+   "started": "2026-12-05T05:33:31Z",
    "unexplained": 0,
    "update": {
     "parts": []
