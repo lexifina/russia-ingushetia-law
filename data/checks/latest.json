@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:17:06Z",
+ "generated": "2026-12-09T16:08:59Z",
  "latest": {
   "pravo-ingushetia|russia/ingushetia/acts": {
    "attempt": 1,
@@ -12,26 +12,37 @@
     "sampled": 2
    },
    "census": {
-    "checked": 717,
+    "checked": 723,
     "current": 717,
     "gone": 0,
     "held": 717,
     "newest_in_repo": "2026-12-01",
-    "pending": 0,
+    "pending": 6,
     "repo": 717,
-    "source_in_scope": 717
+    "source_in_scope": 723
    },
-   "check_id": "ru-pravo-ingushetia-20261208T052838Z",
-   "commits": null,
+   "check_id": "ru-pravo-ingushetia-20261209T151930Z",
+   "commits": {
+    "count": 2,
+    "from": "962e1b373fae634539af2d60bb4122f0526ca961",
+    "to": "74ed604c2b6861339f0fa41ee0baab837cd2c704"
+   },
    "corpus": "russia/ingushetia/acts",
    "error": null,
-   "finished": "2026-12-08T05:29:02Z",
+   "finished": "2026-12-09T15:20:01Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region06: 717 law-type documents listed (every page read); 717 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region06: 723 law-type documents listed (every page read); 717 held here; 6 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "0600202612090002",
+     "0600202612090003",
+     "0600202612090004",
+     "0600202612090005",
+     "0600202612090006",
+     "0600202612090007"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +50,33 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "0600202612090002",
+     "0600202612090003",
+     "0600202612090004",
+     "0600202612090005",
+     "0600202612090006",
+     "0600202612090007"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "717 law-type documents in block region06; newest published 2026-12-01",
+   "snapshot": "723 law-type documents in block region06; newest published 2026-12-09",
    "source": "pravo-ingushetia",
-   "started": "2026-12-08T05:28:38Z",
+   "started": "2026-12-09T15:19:30Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261209-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +85,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 194,
+    "versions_checked": 195,
     "versions_differ": 0
    }
   }
