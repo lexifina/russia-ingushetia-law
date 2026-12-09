@@ -1,6 +1,6 @@
 # How this repository was made (Republic of Ingushetia)
 
-This file is written by the build on 2026-12-02, the day the source data was retrieved.
+This file is written by the build on 2026-12-09, the day the source data was retrieved.
 
 ## Sources
 
@@ -36,23 +36,23 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `zakony-2023` | Republic of Ingushetia: catalogue of the laws published in 2023 (facts only, no law text) | 19 | 2023-01-03 to 2023-12-31 |
 | `zakony-2024` | Republic of Ingushetia: catalogue of the laws published in 2024 (facts only, no law text) | 10 | 2024-01-31 to 2024-12-27 |
 | `zakony-2025` | Republic of Ingushetia: catalogue of the laws published in 2025 (facts only, no law text) | 11 | 2025-02-13 to 2025-12-30 |
-| `zakony-2026` | Republic of Ingushetia: catalogue of the laws published in 2026 (facts only, no law text) | 15 | 2026-02-20 to 2026-12-01 |
+| `zakony-2026` | Republic of Ingushetia: catalogue of the laws published in 2026 (facts only, no law text) | 16 | 2026-02-20 to 2026-12-09 |
 
-The build made 194 commits:
+The build made 195 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 12 | baseline texts where the record starts |
-| 182 | named laws, court decisions and treaties |
+| 183 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 0 commits on the branch `future`: laws not yet in force on 2026-12-02.
+- 0 commits on the branch `future`: laws not yet in force on 2026-12-09.
 - 0 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 182 laws in the record.
-- 376 tags.
+- 183 laws in the record.
+- 378 tags.
 
 ## Dates
 
@@ -64,7 +64,7 @@ When a law gives no date of its own, the default rule applies: Catalogue entries
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `bdd0ed14c69edab7fc21611b047ba80ad348be4eac737ba19b70a37097fb99ff` (751408 bytes).
+- Corpus: sha256 `f4300a3340b59b8546ca709bdb63b227ca1ca7c9119fa0a14263c24414cd37c1` (801617 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 

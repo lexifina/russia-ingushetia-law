@@ -1,9 +1,10 @@
 # Republic of Ingushetia: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 15 versions, from 2026-02-20 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region06>
+Законы 2026 · 16 versions, from 2026-02-20 (latest in force: 2026-12-09) · <http://publication.pravo.gov.ru/documents/block/region06>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
+| Закон № 1-РКЗ | [1-rkz.md](1-rkz.md) | 1 | 2026-12-09 |
 | Закон № 1-РЗ | [1-rz.md](1-rz.md) | 0 |  |
 | Закон № 10-РЗ | [10-rz.md](10-rz.md) | 1 | 2026-03-18 |
 | Закон № 11-РЗ | [11-rz.md](11-rz.md) | 1 | 2026-03-18 |
@@ -47,7 +48,12 @@
 | Закон № 46-РЗ | [46-rz.md](46-rz.md) | 1 | 2026-10-05 |
 | Закон № 47-РЗ | [47-rz.md](47-rz.md) | 1 | 2026-10-05 |
 | Закон № 48-РЗ | [48-rz.md](48-rz.md) | 1 | 2026-12-01 |
+| Закон № 49-РЗ | [49-rz.md](49-rz.md) | 1 | 2026-12-09 |
 | Закон № 5-РЗ | [5-rz.md](5-rz.md) | 0 |  |
+| Закон № 50-РЗ | [50-rz.md](50-rz.md) | 1 | 2026-12-09 |
+| Закон № 51-РЗ | [51-rz.md](51-rz.md) | 1 | 2026-12-09 |
+| Закон № 52-РЗ | [52-rz.md](52-rz.md) | 1 | 2026-12-09 |
+| Закон № 53-РЗ | [53-rz.md](53-rz.md) | 1 | 2026-12-09 |
 | Закон № 6-РЗ | [6-rz.md](6-rz.md) | 0 |  |
 | Закон № 7-РЗ | [7-rz.md](7-rz.md) | 0 |  |
 | Закон № 8-РЗ | [8-rz.md](8-rz.md) | 0 |  |
