@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:07:18Z",
+ "generated": "2026-12-12T15:07:00Z",
  "latest": {
   "pravo-ingushetia|russia/ingushetia/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-ingushetia-20261211T150429Z",
+   "check_id": "ru-pravo-ingushetia-20261212T150426Z",
    "commits": null,
    "corpus": "russia/ingushetia/acts",
    "error": "RuntimeError: russia-ingushetia-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:04:31Z",
+   "finished": "2026-12-12T15:04:27Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-ingushetia",
-   "started": "2026-12-11T15:04:29Z",
+   "started": "2026-12-12T15:04:26Z",
    "unexplained": 0,
    "verify": null
   }
