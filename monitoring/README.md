@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Ingushetia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-16 15:04 UTC, Republic of Ingushetia: Official Internet Portal of Legal Information (region06): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-17 15:04 UTC, Republic of Ingushetia: Official Internet Portal of Legal Information (region06): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-17 15:04](checks/2026-12.md#ru-pravo-ingushetia-20261217t150436z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 14:05](checks/2026-12.md#ru-pravo-ingushetia-20261217t140524z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 13:04](checks/2026-12.md#ru-pravo-ingushetia-20261217t130446z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 12:04](checks/2026-12.md#ru-pravo-ingushetia-20261217t120431z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 11:04](checks/2026-12.md#ru-pravo-ingushetia-20261217t110440z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 10:04](checks/2026-12.md#ru-pravo-ingushetia-20261217t100431z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 09:18](checks/2026-12.md#ru-pravo-ingushetia-20261217t091834z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 05:10](checks/2026-12.md#ru-pravo-ingushetia-20261217t051022z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-16 15:04](checks/2026-12.md#ru-pravo-ingushetia-20261216t150428z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-16 14:04](checks/2026-12.md#ru-pravo-ingushetia-20261216t140433z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-16 13:04](checks/2026-12.md#ru-pravo-ingushetia-20261216t130430z) | pravo-ingushetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
